@@ -8,6 +8,11 @@
 
 ### ʙʀᴀɴᴅ ɢᴜɪᴅᴇ
 
+<img width="250" alt="Screenshot 2023-06-14 at 18 16 33" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/300bfb26-6e59-4dfa-bda7-8e5079c1b896">
+
+<img width="250" alt="Screenshot 2023-06-14 at 18 16 39" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/c4a30db1-c311-49e7-9731-bbf1f87398c0">
+
+
 ### ғɪɢᴍᴀ
 
 
