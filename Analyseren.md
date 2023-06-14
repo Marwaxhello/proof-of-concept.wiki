@@ -17,7 +17,7 @@
 
 ### ᴘʟᴀɴɴɪɴɢ ʙᴏᴀʀᴅ
 
-[ɴᴏᴛɪᴏɴ ᴘʟᴀɴɴɪɴɢ ʙᴏᴀʀᴅ ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317)
+[ɴᴏᴛɪᴏɴ ᴘʟᴀɴɴɪɴɢ ʙᴏᴀʀᴅ ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317.)
 
 ### ʙʀᴏɴɴᴇɴ
 * [ɴᴏᴛɪᴏɴ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317)
