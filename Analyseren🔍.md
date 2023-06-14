@@ -1,2 +1,22 @@
+
+![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/3bb3edda-0f76-4981-978c-519c657afee0)
+
+<br>
+
+### ᴅᴇʙʀɪᴇғɪɴɢ
 ...
-![Fivespark_so](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/6a374172-2f5d-4624-a24e-4fcc492e4390)
+
+### ᴜsᴇʀ sᴛᴏʀʏ
+`ᴇᴇɴ ᴅʏɴᴀᴍɪsᴄʜᴇ ғʀᴏɴᴛᴇɴᴅ ᴅɪᴇ ɴᴀᴀʀ ᴅᴇ ᴀᴘɪ ᴋɪᴊᴋᴛ ᴇɴ ᴘᴇʀ ᴄᴀᴛᴇɢᴏʀɪᴇ ᴏᴠᴇʀᴢɪᴄʜᴛ ᴠᴀɴ sᴇʀᴠɪᴄᴇ ᴄᴏɴᴛʀᴀᴄᴛᴇɴ, ᴘʀɪᴊᴢᴇɴ ᴇɴ ᴡᴇʟᴋᴇ ᴀᴄᴛɪᴠɪᴛᴇɪᴛᴇɴ ᴡᴀᴀʀɪɴ ᴢɪᴛᴛᴇɴ`
+
+### ᴍɪssɪᴏɴ
+ɪᴋ ɢᴀ ᴇᴇɴ ʟᴀᴅɪɴɢsᴘᴀɢɪɴᴀ ʙᴏᴜᴡᴇɴ ᴏᴘ ʙᴀsɪs ᴠᴀɴ ᴅᴇ ʜᴜʙ (ᴀᴘɪ's ᴠᴀɴ ғɪᴠᴇsᴘᴀʀᴋ).
+
+### ᴘʟᴀɴɴɪɴɢ ʙᴏᴀʀᴅ
+
+[ɴᴏᴛɪᴏɴ ᴘʟᴀɴɴɪɴɢ ʙᴏᴀʀᴅ ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317)
+
+### ʙʀᴏɴɴᴇɴ
+* [ɴᴏᴛɪᴏɴ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317)
+* [ғɪᴠᴇsᴘᴀʀᴋ](https://fivespark.com/)
+* [ғɪɢᴍᴀ](https://www.figma.com/file/RDGjE4seiJlb45R1JYuaIH/FIVE-SP%E2%9C%A8RK?type=design&node-id=0-1&t=psoQXobWHRHQS9ko-0)
