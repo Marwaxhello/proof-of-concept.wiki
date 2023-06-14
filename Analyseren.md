@@ -23,5 +23,6 @@
 * [ɴᴏᴛɪᴏɴ](https://www.notion.so/FIVE-SP-RK-c59010dc9577464bbf7e027e2c4fb317)
 * [ғɪᴠᴇsᴘᴀʀᴋ](https://fivespark.com/)
 * [ғɪɢᴍᴀ](https://www.figma.com/file/RDGjE4seiJlb45R1JYuaIH/FIVE-SP%E2%9C%A8RK?type=design&node-id=0-1&t=psoQXobWHRHQS9ko-0)
+* [ᴘɪɴᴛᴇʀᴇsᴛ ](https://nl.pinterest.com/pin/367676757093192677/)
 
 ![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/ba14f2e2-5a54-425b-a348-4e9a35b18027)
