@@ -2,7 +2,16 @@
 
 ### ᴀssᴇsᴍᴇɴᴛ ᴘʀᴇᴘ
 
-ɪɴ ᴡᴇᴇᴋ 2 ᴢɪᴊɴ ᴡᴇ ɪɴ ɢʀᴏᴇᴘᴊᴇs ɢᴀᴀɴ ᴢɪᴛᴛᴇɴ ᴍᴇᴛ ᴇᴇɴ 2ᴅᴇ ᴊᴀᴀʀs ᴇɴ ᴡᴇ ʜᴇʙʙᴇɴ ᴀʟʟᴇ ɢᴇᴅʀᴀɢs ᴄʀɪᴛᴇʀɪᴀ ᴜɪᴛɢᴇʟᴇɢᴅ ɪɴ ᴏɴᴢᴇ ᴇɪɢᴇɴ ᴡᴏᴏʀᴅᴇɴ ᴇɴ ɴᴀᴀʀ ᴀɴᴅᴇʀᴇ ʟᴜɪsᴛᴇʀᴇɴ.
+ɪɴ ᴡᴇᴇᴋ 2 ᴢɪᴊɴ ᴡᴇ ɪɴ ɢʀᴏᴇᴘᴊᴇs ɢᴀᴀɴ ᴢɪᴛᴛᴇɴ ᴍᴇᴛ ᴇᴇɴ 2ᴅᴇ ᴊᴀᴀʀs ᴇɴ ᴡᴇ ʜᴇʙʙᴇɴ ᴀʟʟᴇ ɢᴇᴅʀᴀɢs ᴄʀɪᴛᴇʀɪᴀ ᴜɪᴛɢᴇʟᴇɢᴅ ɪɴ ᴏɴᴢᴇ ᴇɪɢᴇɴ ᴡᴏᴏʀᴅᴇɴ ᴇɴ ɴᴀᴀʀ ᴀɴᴅᴇʀᴇ ʟᴜɪsᴛᴇʀᴇɴ. Ook hebben we onze code samen gechecked en feedback voor elkaar geschreven.
+
+<img width="400" alt="Screenshot 2023-06-17 at 13 01 09" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/d77602e0-75d3-4bc9-946d-77fa6485e3ba">
+
+<br>
+
+<img width="400" alt="Screenshot 2023-06-17 at 13 02 23" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/812830c9-cee1-4275-9a4d-199bb0dbaf7e">
+
+
+
 
 ### ɪssᴜᴇs
 ### ʟɪɢʜᴛʜᴏᴜsᴇ
