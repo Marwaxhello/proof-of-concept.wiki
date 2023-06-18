@@ -35,7 +35,7 @@
 
 ### ғɪɢᴍᴀ
 
-[ғɪɢᴍᴀ ʟᴀʏᴏᴜᴛ ](https://www.figma.com/file/RDGjE4seiJlb45R1JYuaIH/FIVE-SP%E2%9C%A8RK?type=design&node-id=0-1&t=Lkmy15asD01g3SLi-0)
+[ғɪɢᴍᴀ ʟᴀʏᴏᴜᴛ ](https://www.figma.com/file/RDGjE4seiJlb45R1JYuaIH/FIVE-SP%E2%9C%A8RK?type=design&node-id=0-1&t=fWeptsTPjWP12CPN-0)
 
 ### ᴀᴄᴛɪᴠɪᴛʏ ᴅɪᴀɢʀᴀᴍ
 ### ᴡɪʀᴇғʟᴏᴡ
