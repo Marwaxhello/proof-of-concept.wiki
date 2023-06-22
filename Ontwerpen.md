@@ -32,10 +32,11 @@
 
 <img width="350" alt="Screenshot 2023-06-14 at 23 09 02" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/d4339403-626c-429a-8836-73f9101a1666">
 
-
 ### ғɪɢᴍᴀ
 
 [ғɪɢᴍᴀ ʟᴀʏᴏᴜᴛ ](https://www.figma.com/file/RDGjE4seiJlb45R1JYuaIH/FIVE-SP%E2%9C%A8RK?type=design&node-id=0-1&t=fWeptsTPjWP12CPN-0)
+
+<img width="400" alt="Screenshot 2023-06-22 at 06 58 19" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/66d726eb-99cf-4ea9-ae91-d5df77f4ee7c">
 
 ### ᴀᴄᴛɪᴠɪᴛʏ ᴅɪᴀɢʀᴀᴍ
 ### ᴡɪʀᴇғʟᴏᴡ
