@@ -44,5 +44,7 @@
 * [ᴘɪɴᴛᴇʀᴇsᴛ ](https://nl.pinterest.com/pin/367676757093192677/)
 * [ᴄxʟ](https://cxl.com/)
 * [ᴡᴇʙғʟᴏᴡ](https://webflow.com/)
+* [ʙʟᴏɢ ʜᴜʙsᴘᴏᴛ](https://blog.hubspot.com/website/css-animation-examples)
+* [ᴄʜᴀᴛ.ᴏᴘᴇɴᴀɪ](https://chat.openai.com/?model=text-davinci-002-render-sha)
 
 ![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/ba14f2e2-5a54-425b-a348-4e9a35b18027)
