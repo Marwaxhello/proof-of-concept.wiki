@@ -15,6 +15,8 @@
 
 ### ɪssᴜᴇs
 
+[ᴘʀᴏᴏғ ᴏғ ᴄᴏɴᴄᴇᴘᴛ ɪssᴜᴇs](https://github.com/Marwaxhello/proof-of-concept/issues)
+
 <img width="400" alt="Screenshot 2023-06-23 at 19 00 50" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/2e52e6e6-a09a-41c1-8881-65bb631a5876">
 
 
