@@ -69,14 +69,7 @@
 
 <img width="400" alt="Screenshot 2023-06-23 at 16 46 00" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/bf42c3fd-8033-474e-af39-fbd4de7ae1b4">
 
-### ᴡᴇᴋᴇʟɪᴊᴋs ᴍᴇᴇᴛɪɴɢ
 
-Sander en ik waren samen op school en Siem en Zenit waren thuis!
 
-<img width="500" alt="Screenshot 2023-06-24 at 10 44 14" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/fbe0b516-68e3-4c2a-8fba-031880713bbe">
-
-### ᴄᴏɴᴛᴀᴄᴛ ᴍᴇᴛ ᴋᴇᴇs
-
-mailtjes laten zien
 
 ![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/087c6024-8866-4336-a19f-4c2434010e5b)
