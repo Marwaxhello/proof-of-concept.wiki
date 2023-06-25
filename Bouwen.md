@@ -88,7 +88,7 @@ Ik heb de website responsive gemaakt en mobile first begonnen en aangepast aan v
 
  `<source srcset="Consultancy gesprek-2.webp" type="image/webp">`
 
- `<img src="Consultancy gesprek-2.webp" class="main-img" loading="lazy" alt="image 5 sparks" width="50px" height="30px">`
+ `<img src="Consultancy gesprek-2.webp" class="main-img" loading="lazy" alt="image 5 sparks">`
 
  `</picture>`
 
