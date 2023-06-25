@@ -2,6 +2,8 @@
 
 ![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/e03b81b2-c5be-44eb-ab32-12d6521621d9)
 
+Ik begon
+
 ### ɴᴏᴅᴇ
 
 ɪᴋ ʙᴇɢᴏɴ ᴍᴇᴛ ʜᴇᴛ ɪɴsᴛᴀʟʟᴇʀᴇɴ ᴠᴀɴ ɴᴏᴅᴇ ᴇɴ ᴅᴇ ʙᴇɴᴏᴅɪɢᴅᴇ ᴘᴀᴋᴋᴇᴛᴛᴇɴ ᴀʟs ʙᴀsɪs.
