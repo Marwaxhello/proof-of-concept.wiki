@@ -49,6 +49,11 @@
 
 ### ᴘᴀɢᴇsᴘᴇᴇᴅ ɪɴsɪɢʜᴛs 
 
+<img width="600" alt="Screenshot 2023-06-25 at 20 32 52" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/a38a7a36-39d2-4524-b7c0-3db91d7e2191">
+
+<img width="600" alt="Screenshot 2023-06-25 at 20 33 14" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/498d0a59-8c78-4fe1-b2c8-cdc7b0f34671">
+
+
 ### ᴀssᴇsᴍᴇɴᴛ ᴘʀᴇᴘ
 
 ɪɴ ᴡᴇᴇᴋ 2 ᴢɪᴊɴ ᴡᴇ ɪɴ ɢʀᴏᴇᴘᴊᴇs ɢᴀᴀɴ ᴢɪᴛᴛᴇɴ ᴍᴇᴛ ᴇᴇɴ 2ᴅᴇ ᴊᴀᴀʀs ᴇɴ ᴡᴇ ʜᴇʙʙᴇɴ ᴀʟʟᴇ ɢᴇᴅʀᴀɢs ᴄʀɪᴛᴇʀɪᴀ ᴜɪᴛɢᴇʟᴇɢᴅ ɪɴ ᴏɴᴢᴇ ᴇɪɢᴇɴ ᴡᴏᴏʀᴅᴇɴ ᴇɴ ɴᴀᴀʀ ᴀɴᴅᴇʀᴇ ʟᴜɪsᴛᴇʀᴇɴ.
