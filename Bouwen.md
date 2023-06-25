@@ -30,7 +30,7 @@ Ik begon
 
 <img width="600" alt="Screenshot 2023-06-25 at 15 35 55" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/b915cef0-95ea-435c-9e50-46890bcbd400">
 
-### CSS
+### ᴄss
 
 ɪᴋ ʜᴇʙ ᴇᴇɴ ᴛᴇᴋsᴛᴀɴɪᴍᴀᴛɪᴇ ɢᴇᴍᴀᴀᴋᴛ ɪɴ ᴄss ᴍᴇᴛ ᴇᴇɴ sʟɪᴅᴇ-ᴇғғᴇᴄᴛ ᴇɴ ᴋʟᴇᴜʀᴠᴇʀᴀɴᴅᴇʀɪɴɢ ʙɪᴊ ʜᴏᴠᴇʀ, ᴏᴍ ᴍɪᴊɴ ᴡᴇʙsɪᴛᴇ ᴇᴇɴ sᴜʙᴛɪᴇʟᴇ ᴀɴɪᴍᴀᴛɪᴇ ᴛᴇ ɢᴇᴠᴇɴ.
 
