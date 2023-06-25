@@ -1,17 +1,20 @@
 ### ғɪᴠᴇ sᴘᴀʀᴋ
 
-Meeting terug kijken
+ɪᴋ ʜᴇʙ ᴅᴇ ᴇᴇʀsᴛᴇ ᴍᴇᴇᴛɪɴɢ ʟᴀᴛᴇʀ ᴛᴇʀᴜɢɢᴇᴋᴇᴋᴇɴ, ʜɪᴇʀ ʜᴇʙ ɪᴋ ʜᴇʟᴀᴀs ɢᴇᴇɴ sᴄʀᴇᴇɴsʜᴏᴛ ᴠᴀɴ ɢᴇᴍᴀᴀᴋᴛ
 
 ### ᴡᴇᴋᴇʟɪᴊᴋs ᴍᴇᴇᴛɪɴɢ
 
-Sander en ik waren samen op school en Siem en Zenit waren thuis!
+sᴀɴᴅᴇʀ ᴇɴ ɪᴋ ᴡᴀʀᴇɴ sᴀᴍᴇɴ ᴏᴘ sᴄʜᴏᴏʟ ᴇɴ sɪᴇᴍ ᴇɴ ᴢᴇɴɪᴛ ᴡᴀʀᴇɴ ᴛʜᴜɪs!
 
 <img width="500" alt="Screenshot 2023-06-24 at 10 44 14" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/fbe0b516-68e3-4c2a-8fba-031880713bbe">
 
 ### ᴄᴏɴᴛᴀᴄᴛ ᴍᴇᴛ ᴋᴇᴇs
 
-mailtjes laten zien
 
+<img width="600" alt="Screenshot 2023-06-25 at 20 48 54" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/856df4b4-b932-4d1d-91a8-14501d569a94">
+
+<br>
+<img width="600" alt="Screenshot 2023-06-25 at 20 49 37" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/a8f379b3-66fb-4218-802b-c5961bb13ad0">
 
 
 
