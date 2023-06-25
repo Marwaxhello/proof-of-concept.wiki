@@ -13,9 +13,21 @@
 
 
 ### sᴄʜᴇᴛsᴇɴ
-...
+
+ɪᴋ ʙᴇɢᴏɴ ᴍᴇᴛ ᴇᴇɴ ᴘᴀᴀʀ sᴄʜᴇᴛsᴇɴ ᴛᴇ ᴍᴀᴋᴇɴ
+
+<img width="500" alt="Screenshot 2023-06-25 at 23 24 31" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/91af6b83-6b0f-4294-a4b3-402671ad6274">
+
+<br> 
+
+<img width="500" alt="Screenshot 2023-06-25 at 23 24 45" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/8699a1bc-7735-4120-9630-b48799257ec5">
+
 
 ### ʙʀᴇᴀᴋᴅᴏᴡɴ sᴄʜᴇᴛs
+
+ɪᴋ ʜᴇʙ ᴅᴀᴀʀɴᴀ ᴇᴇɴ ʙʀᴇᴀᴋᴅᴏᴡɴsᴄʜᴇᴛs ɢᴇᴍᴀᴀᴋᴛ ᴏᴍ ᴏɴɢᴇᴠᴇᴇʀ ᴛᴇ ᴡᴇᴛᴇɴ ᴡᴀᴀʀ ɪᴋ ᴍᴏᴇᴛ ʙᴇɢɪɴɴᴇɴ.
+
+<img width="596" alt="Screenshot 2023-06-25 at 23 32 28" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/1e66dc93-5e44-403d-9455-73d9c6bd00d9">
 
 
 ### ʙʀᴀɴᴅ ɢᴜɪᴅᴇ
@@ -38,9 +50,14 @@
 
 <img width="400" alt="Screenshot 2023-06-22 at 06 58 19" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/66d726eb-99cf-4ea9-ae91-d5df77f4ee7c">
 
-### ᴀᴄᴛɪᴠɪᴛʏ ᴅɪᴀɢʀᴀᴍ
 ### ᴡɪʀᴇғʟᴏᴡ
-### ɴᴏᴛɪᴏɴ
+ɪᴋ ʜᴇʙ ᴏᴏᴋ ᴇᴇɴ ᴡɪʀᴇғʟᴏᴡ ɢᴇᴍᴀᴀᴋᴛ ᴍᴇᴛ ᴡᴀᴛ ɢᴇʙᴇᴜʀᴛ ᴀʟs ᴊᴇ ᴏᴘ ᴅᴇ ᴍᴇɴᴜ ᴄʟɪᴄᴋᴛ.
+
+<img width="500" alt="Screenshot 2023-06-25 at 23 36 40" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/0668e5db-577a-48ae-8519-ab36c1512961">
+
+<br>
+ 
+<img width="500" alt="Screenshot 2023-06-25 at 23 36 55" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/6a5a883c-caa6-44c9-8304-22745d43d9ed">
 
 ![image](https://github.com/Marwaxhello/proof-of-concept/assets/112861555/6b242e22-00bf-4933-8c49-e6c080a6f797)
 
