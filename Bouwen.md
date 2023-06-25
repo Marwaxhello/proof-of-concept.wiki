@@ -33,6 +33,22 @@
 
 <img width="600" alt="Screenshot 2023-06-25 at 15 35 55" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/b915cef0-95ea-435c-9e50-46890bcbd400">
 
+### CSS
+
+ɪᴋ ʜᴇʙ ᴇᴇɴ ᴛᴇᴋsᴛᴀɴɪᴍᴀᴛɪᴇ ɢᴇᴍᴀᴀᴋᴛ ɪɴ ᴄss ᴍᴇᴛ ᴇᴇɴ sʟɪᴅᴇ-ᴇғғᴇᴄᴛ ᴇɴ ᴋʟᴇᴜʀᴠᴇʀᴀɴᴅᴇʀɪɴɢ ʙɪᴊ ʜᴏᴠᴇʀ, ᴏᴍ ᴍɪᴊɴ ᴡᴇʙsɪᴛᴇ ᴇᴇɴ sᴜʙᴛɪᴇʟᴇ ᴀɴɪᴍᴀᴛɪᴇ ᴛᴇ ɢᴇᴠᴇɴ.
+
+<img width="600" alt="Screenshot 2023-06-25 at 15 45 17" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/3da1da1b-3fb1-4fb6-8010-5b92d8d2ad49">
+
+ᴅɪᴛ ɪᴅᴇᴇ ʜᴇʙ ɪᴋ ᴠᴀɴ ᴄᴏᴅᴇᴘᴇɴ ɢᴇᴋʀᴇɢᴇɴ.
+
+<img width="600" alt="Screenshot 2023-06-21 at 23 33 34" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/3f7c5781-cca1-4f7a-867a-d59eff257c6e">
+
+ᴅᴀᴀʀɴᴀᴀsᴛ ʜᴇʙ ɪᴋ ᴏᴏᴋ ᴀᴀɴ ᴍɪᴊɴ sᴇᴄᴛɪᴇ ᴅᴇ ɪᴅ "ʜᴇʀᴏ" ᴛᴏᴇɢᴇᴠᴏᴇɢᴅ ᴇɴ ᴇᴇɴ ᴀʀᴇᴀ-ʟᴀʙᴇʟ ᴛᴏᴇɢᴇᴡᴇᴢᴇɴ.
+
+<img width="600" alt="Screenshot 2023-06-25 at 15 56 15" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/958eed3b-6101-44c3-accc-9a2af57602c9">
+ <br>
+<img width="600" alt="Screenshot 2023-06-25 at 15 54 47" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/df4b5373-2c6d-4738-82cd-d2c00973f175">
+
 ### ᴘᴇ
 
 Ik heb de website responsive gemaakt en mobile first begonnen en aangepast aan verschillende schermformaten en apparaten door gebruik te maken van CSS-mediaquery's. Hierdoor ziet de website er goed uit en is deze bruikbaar op zowel desktopcomputers als mobiele apparaten.
